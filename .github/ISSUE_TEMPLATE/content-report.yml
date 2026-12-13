@@ -1,0 +1,41 @@
+name: 掲載内容についての連絡（公開）
+description: この Issue は誰でも閲覧できます。公開したくない内容はお問い合わせフォームをご利用ください。
+title: "[掲載内容] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        掲載しているデザインは、すべて架空のブランド・人物・価格による習作です。
+        権利上の問題などがあれば、確認のうえ速やかに修正・削除します。
+        **この投稿は公開されます。** 個人情報や公開したくない内容は、[お問い合わせフォーム](https://forms.gle/5y8X3u1LzykGkArD6) からお送りください。
+  - type: input
+    id: design
+    attributes:
+      label: 対象のデザイン
+      description: 例：001 / 目次全体
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: お問い合わせの種類
+      options:
+        - 権利・商標について
+        - 内容の誤り
+        - その他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 内容
+      description: どの部分について、何が気になるかを書いてください。
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: 確認
+      options:
+        - label: この投稿が誰でも閲覧できることを理解しました
+          required: true
